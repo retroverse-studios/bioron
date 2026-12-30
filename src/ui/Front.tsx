@@ -53,7 +53,7 @@ export function Front({ now, onBegin, onMade }: { now: number; onBegin: (t: Test
       </section>
       <section className="part">
         <h2>What this is</h2>
-        <p><strong>It is for fun.</strong> There is no scientific evidence that biorhythms work, and they have had their chance: in 1998 a psychologist, Terence Hines, went through 134 studies of them, and concluded that the idea does not hold up. Nothing here predicts anything, and none of it is advice.</p>
+        <p><strong>It is for fun.</strong> There is no scientific evidence that biorhythms can tell you about yourself or your future, and they have had their chance. In 1998 a psychologist, Terence Hines, went through 134 studies of them, and concluded that the idea does not hold up. Nothing here predicts anything, and none of it is advice.</p>
         <p>The sums are real, and so is the test. The waves are not.</p>
       </section>
       <section className="part">

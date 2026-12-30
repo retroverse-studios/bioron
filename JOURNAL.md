@@ -9,3 +9,5 @@ The first question was what a fair test is. Counting hits is not fair, because g
 The page is the paper that comes out of the machine's mouth. The machine is the one from the cartridge's box, and the diary is holes punched in the paper. At the end the waves are printed over the holes.
 
 While it was being built Michael asked whether every Fortune Machine says that it is for fun, and named the big NUMERON and ASTRON as the ones that say it best. They say it in a part of its own and not only at the foot, so this page has one too: "What this is".
+
+The other machines then got the same part, in the same words. In NUMERON and ASTRON there had been a box to agree to before you could start. Michael found that harsh, so nobody has one.
