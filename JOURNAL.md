@@ -11,3 +11,5 @@ The page is the paper that comes out of the machine's mouth. The machine is the 
 While it was being built Michael asked whether every Fortune Machine says that it is for fun, and named the big NUMERON and ASTRON as the ones that say it best. They say it in a part of its own and not only at the foot, so this page has one too: "What this is".
 
 The other machines then got the same part, in the same words. In NUMERON and ASTRON there had been a box to agree to before you could start. Michael found that harsh, so nobody has one.
+
+**The book, 2026-12-30.** The beginner's book went to the cartridge's page, as SABLON's did, and the front page here links to it. Its test is a small one that two people can do by hand: your diary, your chart and five other people's.

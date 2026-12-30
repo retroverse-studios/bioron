@@ -27,4 +27,4 @@ The others cannot really be tested. Nobody can say if a card was wrong. A biorhy
 
 *Open:* putting several people's tests together, by hand, from the files they save. A hundred people would say more than one. It must not need a server.
 
-*Open:* the beginner's book. It may suit the cartridge's page better, as SABLON's does.
+The beginner's book is on the cartridge's page, as SABLON's is, and the front page links to it (2026-12-30).

@@ -52,6 +52,10 @@ export function Front({ now, onBegin, onMade }: { now: number; onBegin: (t: Test
         </p>
       </section>
       <section className="part">
+        <h2>With a pencil</h2>
+        <p>There is a free book for beginners, <a href="https://bioron-2600.retroverse.studio/bioron-book.pdf">Winding people up</a> (PDF, 3 MB). It shows you how to draw your own chart, and has the story of the craze. The same test is in it, done at a table with a friend.</p>
+      </section>
+      <section className="part">
         <h2>What this is</h2>
         <p><strong>It is for fun.</strong> There is no scientific evidence that biorhythms can tell you about yourself or your future, and they have had their chance. In 1998 a psychologist, Terence Hines, went through 134 studies of them, and concluded that the idea does not hold up. Nothing here predicts anything, and none of it is advice.</p>
         <p>The sums are real, and so is the test. The waves are not.</p>
