@@ -1,0 +1,18 @@
+front: I know what sort of day you are having.
+none: You said so little. We are very alike.
+rare: I told you so. I have always told you so. I shall now tell you so again.
+hint: I am not smiling. This is how my face was made.
+good: Better than most. I shall ask them to put that on the box.
+poor: The paper was probably in upside down.
+upside: You are living your life the wrong way round.
+noted: Noted. I knew that.
+noted: Thank you. I am not allowed to say what I think.
+noted: Interesting. For you, I mean.
+noted: I have written it down in ink. It is the only colour I have.
+noted: Punched. That tickles.
+noted: My lights are flashing for another reason.
+noted: I had a guess ready. It is still in the envelope.
+noted: Received. I will hum quietly until tomorrow.
+noted: I make no comment. This is a comment.
+noted: Filed under you.
+noted: Good. Or not. I could not possibly say.

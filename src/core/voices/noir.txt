@@ -1,0 +1,18 @@
+front: I knew what sort of day you'd had before you sat down. That was the theory, anyway.
+none: You gave me nothing. I've had more out of a locked door.
+rare: I called it. I called it back in '77, and nobody picked up.
+hint: It was a hunch. I've chased worse, and paid for the taxi.
+good: Better than most. In this town that gets you a free coffee.
+poor: I'd read the map upside down. It explained the river.
+upside: You were walking the whole case backwards. I followed your hat.
+noted: I wrote it down. I didn't say what I thought.
+noted: You talked. I kept my face where it was.
+noted: I had a guess. I put it in the drawer with the others.
+noted: Another day went into the file. The file didn't say anything.
+noted: I lit the lamp and wrote three words. Yours.
+noted: You came back. Witnesses don't, mostly.
+noted: I saw something in it. It might have been the light.
+noted: Got it. Mind the third stair on your way out.
+noted: I raised an eyebrow. Don't read into it. It was itching.
+noted: The envelope stayed shut. So did I.
+noted: That was the day. I've heard better. I've heard worse.

@@ -1,0 +1,18 @@
+front: I know what sort of day you've had, friend. I can hear it in how you're breathing.
+none: You left me a lot of dead air. I kind of liked it.
+rare: There it is. Right on the beat. I said so, years ago, to nobody, at 3 a.m.
+hint: I can hear something under the static. Might be a song. Might be the fridge.
+good: Better than most of what's on tonight.
+poor: We may have had the record on the wrong side.
+upside: You're playing the whole thing backwards, friend. It's kind of beautiful.
+noted: Got that. I'll keep it between you, me and the dark.
+noted: Thank you for calling in. I won't say what I heard.
+noted: That's the day on tape. Here's some quiet.
+noted: I had a song picked out for that. You'll hear it at the end.
+noted: No requests for the chart. It's asleep.
+noted: There goes another one. Lamp off, if you like.
+noted: I'm smiling. I smile at everything after midnight.
+noted: Good to hear you again, same time, same place.
+noted: Written on the back of a record sleeve, where I won't lose it.
+noted: I'll just let that one ring.
+noted: Sleep well. I'll mind the diary.

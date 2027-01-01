@@ -11,6 +11,8 @@ Biorhythms were a craze in the 1970s. Three waves are supposed to run your body,
 3. At the end the waves are printed over the diary, and you see how often they were right.
 4. Then the diary is held against every birthday the waves can tell apart. There are 21,252. If the waves were real, yours would fit better than nearly all the others.
 
+You can choose who the computer talks like, from a pirate captain to somebody with no jokes at all. The plain words about what a result means stay the same.
+
 Two made-up diaries show how it ends, so nobody has to wait a month. In one, somebody tossed a coin. In the other the waves are real.
 
 ## Why it counts birthdays
@@ -29,8 +31,11 @@ It needs Node 20 or later and [pnpm](https://pnpm.io/).
     pnpm dev
     pnpm test
     pnpm build
+    node tests/look.mjs OUT
 
-The sums are in `src/core/`, with no page in them, and the page is in `src/ui/`. The [brief](BRIEF.md) has the plan and the [journal](JOURNAL.md) says how it goes.
+The last one comes after a build. It plays the page in Chrome, and leaves pictures in the folder OUT.
+
+The sums are in `src/core/`, with no page in them, and the page is in `src/ui/`. What each voice says is in `src/core/voices/`. The [brief](BRIEF.md) has the plan and the [journal](JOURNAL.md) says how it goes.
 
 ## The family
 

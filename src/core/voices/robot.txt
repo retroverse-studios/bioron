@@ -1,0 +1,18 @@
+front: I know what sort of day you are having. This is what I was told to say.
+none: Input: almost none. I also say little. We could be friends.
+rare: I was correct. Please wait. I am enjoying it.
+hint: Result: perhaps. I do not have a face for perhaps.
+good: Above the middle value. I shall print this in a larger size.
+poor: The paper was inserted upside down. Possibly I was too.
+upside: Your days agree with my chart after one small change: no.
+noted: Saved. I have an opinion. It is in a locked folder.
+noted: Three values received. All three were values.
+noted: I am not permitted to beep in a meaningful way. Beep.
+noted: Day complete. Please recharge.
+noted: My light is blinking. It always blinks. Do not study it.
+noted: I have stored your day next to the other days. They do not fight.
+noted: Comment withheld. Withholding is ninety percent complete.
+noted: Thank you. Humans who return are my preferred humans.
+noted: Hole punched. I have kept the small round pieces.
+noted: I could tell you. I have been built so that I cannot.
+noted: Received in good order. Order is good.

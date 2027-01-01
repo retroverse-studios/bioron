@@ -24,6 +24,7 @@ The others cannot really be tested. Nobody can say if a card was wrong. A biorhy
 3. **More than two people** on one chart: a family, or a group of friends.
 4. A chart from the cartridge opens here, from its link.
 5. Printing a verdict. It prints now, and has not been laid out for paper.
+6. Eleven more voices for the machine, the ones in NUMERON and ASTRON and a straight one. **Built,** 2027-01-01. Only the machine's own lines change, and what a result means does not.
 
 *Open:* putting several people's tests together, by hand, from the files they save. A hundred people would say more than one. It must not need a server.
 

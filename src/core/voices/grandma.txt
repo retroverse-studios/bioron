@@ -1,0 +1,18 @@
+front: I can tell what sort of day you're having, dear. I've only to look at you.
+none: You never told me anything, love. I'd have put the kettle on.
+rare: I said so! Didn't I say so? I shall tell them all at the bingo!
+hint: Well now. It might be something, and it might be wind.
+good: Better than most, dear. That's very nice.
+poor: I think I had my glasses on upside down, love.
+upside: You've got your whole life on back to front, dear. Like that jumper.
+noted: I've written it down, love. Have you eaten?
+noted: Thank you for telling me, dear. I shan't say a word.
+noted: I know what I think. I'm having a biscuit instead.
+noted: There. That's another day looked after.
+noted: I'm not making a face, dear. It's just my face.
+noted: It's in the book, next to the shopping.
+noted: You remembered! You are good.
+noted: My lips are sealed, love. It's the toffee.
+noted: Off to bed now. It'll all keep.
+noted: I've put it in the tin with the buttons.
+noted: Well, that's that one done. Mind how you go.

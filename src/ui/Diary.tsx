@@ -1,16 +1,12 @@
 import { useState } from 'react';
 import { answer, calendar, open, type Test } from '../core/diary';
 import type { Answer, Entry } from '../core/score';
+import { words } from '../core/voices';
 import { long, short } from '../core/waves';
 import { Save, save } from './Files';
 import { Strip } from './Strip';
+import { Teller, type Told } from './Teller';
 
-/** Said after an answer. None of them may give away what the chart says. */
-const NOTED = [
-  'Noted. I knew that.', 'Thank you. I am not allowed to say what I think.', 'Interesting. For you, I mean.', 'I have written it down in ink. It is the only colour I have.',
-  'Punched. That tickles.', 'My lights are flashing for another reason.', 'I had a guess ready. It is still in the envelope.', 'Received. I will hum quietly until tomorrow.',
-  'I make no comment. This is a comment.', 'Filed under you.', 'Good. Or not. I could not possibly say.',
-];
 const ASK = ['How was your body?', 'How were your feelings?', 'How was your mind?'];
 const HOWS: [Answer, string][] = [[-1, 'Worse than usual'], [0, 'About the same'], [1, 'Better than usual']];
 
@@ -35,18 +31,19 @@ function Card({ day, now, onSaid }: { day: number; now: number; onSaid: (s: Entr
   );
 }
 
-export function Diary({ test, now, onKeep }: { test: Test; now: number; onKeep: (t: Test | null) => void }) {
+export function Diary({ test, now, onKeep, voice, onVoice }: Told & { test: Test; now: number; onKeep: (t: Test | null) => void }) {
   const [sure, setSure] = useState<'' | 'look' | 'drop'>('');
   const days = open(test, now), done = test.days.length, last = test.days.at(-1), left = test.length - done;
   const fresh = last && last.day >= now - 1 && !days.includes(now);
   return (
     <>
       <h1 tabIndex={-1}>{done ? `${done} of ${test.length} days` : 'Day one'}</h1>
+      <Teller voice={voice} onVoice={onVoice} />
       {days.length > 0 && !done && <p>Compare the day with a usual one of yours. The first thought will do. If you are not sure, it was about the same.</p>}
       {days.map((d) => <Card key={d} day={d} now={now} onSaid={(s) => onKeep(answer(test, d, s))} />)}
       {fresh && (
         <div className="noted" role="status">
-          <p className="says">{NOTED[last.day % NOTED.length]}</p>
+          <p className="says">{words(voice).noted[last.day % words(voice).noted.length]}</p>
           <p>Come back tomorrow evening. {left === 1 ? 'One more day' : `${left} more days`} to go, and a day you miss is only a day longer.</p>
           <p className="act"><button type="button" onClick={() => onKeep({ ...test, days: test.days.slice(0, -1) })}>Change that answer</button></p>
         </div>

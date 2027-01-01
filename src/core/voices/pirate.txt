@@ -1,0 +1,18 @@
+front: I know what sort o' day ye're havin', captain. It's all in the tides.
+none: Ye've told me next to nothin'. A clam's got more to say.
+rare: Shiver me timbers! I said it was the tides! Didn't I say it was the tides?
+hint: There's somethin' on the horizon. Could be land. Could be a gull.
+good: Better than most o' the fleet. I'll take it.
+poor: We may have had the chart upside down. And the ship.
+upside: Ye've sailed the whole voyage backwards, captain.
+noted: It's in the log, in me best ink.
+noted: Aye. I've an opinion, and I'm sittin' on it.
+noted: The parrot heard that. He'll not tell ye what he thinks.
+noted: Another day in the barrel. Lid's on.
+noted: Noted. I'd wink, but I've only the one eye.
+noted: The chart's in the chest, and the chest's locked.
+noted: That's the day stowed. Get to yer hammock.
+noted: I could say somethin'. I'd sooner walk the plank.
+noted: Logged and blotted. Mind the blot.
+noted: Good. Or bad. The sea gives nothin' away, and nor do I.
+noted: Another knot in the rope, captain.

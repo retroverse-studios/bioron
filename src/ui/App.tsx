@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { read, KEY, write, type Test } from '../core/diary';
 import { example, type Who } from '../core/example';
+import { voiced, type Voice } from '../core/voices';
 import { today } from '../core/waves';
 import { Diary } from './Diary';
 import { Foot } from './Foot';
@@ -9,6 +10,8 @@ import { Verdict } from './Verdict';
 
 /** A browser may refuse to say what it has stored. */
 const stored = () => { try { return read(localStorage); } catch { return null; } };
+/** Who told it last. */
+const VOICE = 'bioron-voice', teller = (): Voice => { try { const v = localStorage.getItem(VOICE); return voiced(v) ? v : 'house'; } catch { return 'house'; } };
 type Made = { who: Who; seed: number };
 
 export function App() {
@@ -16,6 +19,8 @@ export function App() {
   const [made, setMade] = useState<Made | null>(null);
   const [now, setNow] = useState(today);
   const [trouble, setTrouble] = useState('');
+  const [voice, hear] = useState(teller);
+  const told = { voice, onVoice: (v: Voice) => { hear(v); try { localStorage.setItem(VOICE, v); } catch { /* then it is for this visit only */ } } };
   const top = useRef<HTMLElement>(null), first = useRef(true);
 
   // The page may stay open past midnight, or the test may go on in another tab.
@@ -40,10 +45,10 @@ export function App() {
       <main className="paper" ref={top}>
         <div className="curl" aria-hidden="true" />
         {trouble && <p className="notice" role="alert">{trouble}</p>}
-        {made ? <Verdict key={made.who + made.seed} test={example(made.who, made.seed)} made={made} onMade={setMade} />
-          : !test ? <Front now={now} onBegin={begin} onMade={setMade} />
-          : test.ended ? <Verdict test={test} onKeep={keep} />
-          : <Diary test={test} now={now} onKeep={keep} />}
+        {made ? <Verdict key={made.who + made.seed} test={example(made.who, made.seed)} made={made} onMade={setMade} {...told} />
+          : !test ? <Front now={now} onBegin={begin} onMade={setMade} {...told} />
+          : test.ended ? <Verdict test={test} onKeep={keep} {...told} />
+          : <Diary test={test} now={now} onKeep={keep} {...told} />}
         <Foot />
       </main>
     </div>

@@ -1,0 +1,18 @@
+front: I know what manner of day thou hast. 'Tis written in three waves.
+none: So brief a part! I have known trees say more.
+rare: I told thee so! In verse! And shall again, in every act to come!
+hint: 'Tis something, or 'tis nothing. Hold thy clapping.
+good: Above the middle. I have had worse notices.
+poor: The waves have quite forgot their lines tonight.
+upside: Thy life is played from Act the Fifth to One.
+noted: 'Tis written, and the ink is not yet dry.
+noted: I have a thought. I'll keep it in my hose.
+noted: The prompter knows. The prompter will not say.
+noted: One scene the more. And still no one is stabbed.
+noted: I thank thee. Exit, yawning, to thy bed.
+noted: My face, thou seest, is a very wall.
+noted: Well spoken. On what followeth, I am mute.
+noted: The curtain's down until tomorrow's eve.
+noted: I saw that coming. Or I saw it not.
+noted: 'Tis entered in the book, between two blots.
+noted: Good. Or else ill. The critics are asleep.

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { answer, calendar, clean, open, pack, read, unpack, write, type Test } from '../src/core/diary';
 import { example } from '../src/core/example';
 import { kind, score, share, type Entry } from '../src/core/score';
+import { parse, voiced, VOICES, words, type Voice } from '../src/core/voices';
 import { at, fromIso, iso, mod, side, today, TOGETHER, WAVES } from '../src/core/waves';
 
 const born = at(1977, 9, 11);
@@ -62,6 +63,21 @@ describe('the score', () => {
     const flat = example('coin', 1).days.map((e) => ({ day: e.day, said: [0, 0, 0] as Entry['said'] }));
     expect(kind(score(born, flat))).toBe('none');
   });
+});
+
+describe('the voices', () => {
+  const all = Object.keys(VOICES) as Voice[], KINDS = ['front', 'none', 'rare', 'hint', 'good', 'poor', 'upside'] as const;
+  it('have something of their own to say to every result, and eleven remarks', () => {
+    const files = import.meta.glob<string>('../src/core/voices/*.txt', { query: '?raw', import: 'default', eager: true });
+    expect(all).toHaveLength(12); expect(Object.keys(files)).toHaveLength(12);
+    const every = all.flatMap((v) => { const w = parse(files[`../src/core/voices/${v}.txt`]!); expect(words(v)).toEqual(w); expect(Object.keys(w).sort()).toEqual([...KINDS, 'noted'].sort()); expect(w.noted, v).toHaveLength(11); return [...KINDS.map((k) => w[k]), ...w.noted]; });
+    expect(new Set(every).size).toBe(12 * 18);
+    for (const t of every) { expect(t).toMatch(/^[A-Z’].*[.!?]$/); expect(t).not.toMatch(/[—–|'"]|\s\s/); }
+  });
+  it('do not give away the chart after an answer', () => {
+    for (const v of all) for (const t of words(v).noted) expect(t).not.toMatch(/\b(right|wrong|agree\w*|wave\w*|match\w*)\b/i);
+  });
+  it('are only these', () => { expect(voiced('pirate')).toBe(true); for (const v of ['', 'toString', null, 3]) expect(voiced(v)).toBe(false); });
 });
 
 describe('the diary', () => {

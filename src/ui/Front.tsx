@@ -1,11 +1,13 @@
 import { useState, type FormEvent } from 'react';
 import { LENGTHS, type Test } from '../core/diary';
 import type { Who } from '../core/example';
+import { words } from '../core/voices';
 import { fromIso, iso } from '../core/waves';
 import { Load } from './Files';
 import { Name } from './Name';
+import { Teller, type Told } from './Teller';
 
-export function Front({ now, onBegin, onMade }: { now: number; onBegin: (t: Test) => void; onMade: (m: { who: Who; seed: number }) => void }) {
+export function Front({ now, onBegin, onMade, voice, onVoice }: Told & { now: number; onBegin: (t: Test) => void; onMade: (m: { who: Who; seed: number }) => void }) {
   const [born, setBorn] = useState(''), [length, setLength] = useState<number>(LENGTHS[0]), [wrong, setWrong] = useState('');
   const start = (e: FormEvent) => {
     e.preventDefault();
@@ -17,7 +19,8 @@ export function Front({ now, onBegin, onMade }: { now: number; onBegin: (t: Test
   return (
     <>
       <Name />
-      <h1 tabIndex={-1}>I know what sort of day you are having.</h1>
+      <h1 tabIndex={-1}>{words(voice).front}</h1>
+      <Teller voice={voice} onVoice={onVoice} />
       <p className="lead">This computer thinks it is 1977. It says that three waves have run your body, your feelings and your mind since the day you were born. People have tested that many times, and it does not work.</p>
       <p className="lead"><strong>But nobody has tested it on you.</strong></p>
       <form className="part" onSubmit={start} noValidate>

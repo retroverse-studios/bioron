@@ -1,0 +1,18 @@
+front: Do biorhythms know what sort of day you are having?
+none: There are too few answers to score.
+rare: Your own birthday did unusually well.
+hint: Your own birthday did better than luck usually does.
+good: Your own birthday did better than average.
+poor: Your own birthday did worse than average.
+upside: Your own birthday did worse than nearly all the others.
+noted: Your answers are saved.
+noted: That is today done.
+noted: Another day is in the diary.
+noted: Saved. The chart stays hidden.
+noted: Your diary is one day longer.
+noted: Thank you. The day is written down.
+noted: The three answers are in.
+noted: Saved in this browser.
+noted: The day is recorded.
+noted: That is all for this evening.
+noted: Done. There is nothing else to fill in.

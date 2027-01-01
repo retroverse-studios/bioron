@@ -1,0 +1,18 @@
+front: I KNOW what sort of day you're having! It's all about the WAVES!
+none: There's nothing on the scoreboard! They never left the changing room!
+rare: UNBELIEVABLE! I called it! I CALLED IT! Play it again! And again!
+hint: Is it in? IS IT IN? It's hit the post! Let's have a replay!
+good: Top half of the table! They'll take that on the bus home!
+poor: We've had the pitch the wrong way up! The WHOLE game!
+upside: Into their own net! Every single day! What consistency!
+noted: It's on the card! No spoilers from me!
+noted: And that's another day played!
+noted: I can't say a thing! It's KILLING me!
+noted: They turned up again! What an attitude!
+noted: The envelope is SEALED! Look at that seal!
+noted: Three answers! Clean as you like!
+noted: I've gone red, and it means NOTHING!
+noted: That's the whistle for today! Get some rest!
+noted: In the book! Neat handwriting, too!
+noted: No comment from the box! That's a first!
+noted: One more on the board! It's a long season!

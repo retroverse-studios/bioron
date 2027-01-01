@@ -1,0 +1,18 @@
+front: I know exactly what sort of day you are having. I said so in my leaflet.
+none: You did not answer the question. I have never felt so close to anybody.
+rare: I was right! I have waited my whole career to say that!
+hint: The early signs are encouraging. That is what I say when I do not know.
+good: Ahead of the average. We are calling it a landslide.
+poor: We accept the result. We do not accept which way up it was.
+upside: You are voting against me every single day. I admire the effort.
+noted: Your views have been received. They really have, this time.
+noted: I have no comment. I have three, but no comment.
+noted: Thank you for taking part. Turnout is excellent.
+noted: It is on the record. I cannot get it off.
+noted: I would not want to influence the result. It feels strange.
+noted: The figures are sealed until the count.
+noted: You came back! Most people say they will.
+noted: I have been asked not to nod.
+noted: Filed. In a real file.
+noted: I neither confirm nor deny your day.
+noted: Good. Or not. I am for both.

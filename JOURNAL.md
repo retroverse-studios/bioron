@@ -13,3 +13,5 @@ While it was being built Michael asked whether every Fortune Machine says that i
 The other machines then got the same part, in the same words. In NUMERON and ASTRON there had been a box to agree to before you could start. Michael found that harsh, so nobody has one.
 
 **The book, 2026-12-30.** The beginner's book went to the cartridge's page, as SABLON's did, and the front page here links to it. Its test is a small one that two people can do by hand: your diary, your chart and five other people's.
+
+**Eleven more voices, 2027-01-01.** Michael remembered that NUMERON and ASTRON let you choose who tells it, and asked for the same in every big version. The machine says little here, so each voice has 18 lines: one on the front, one for each of the six sorts of result, and eleven remarks for after a day is filled in. None of the remarks may give the chart away, so all of them are about the writing down and not about the day. The plain words beside them, which say what a result means, are the same in every voice.
